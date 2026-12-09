@@ -14,6 +14,12 @@ nav a:hover { color:var(--ink); }
 .hero { padding:56px 0 30px; }
 .hero h1 { font-weight:normal; font-size:2.3em; margin:.2em 0; }
 .hero p.sub { color:var(--muted); font-size:1.15em; max-width:640px; }
+.ny-snow { position:fixed; top:0; left:0; width:100%; height:100%; pointer-events:none; z-index:5; overflow:hidden; }
+.ny-flake { position:absolute; top:-3vh; border-radius:50%; background:#fff; animation:nyfall linear infinite; }
+@keyframes nyfall { 0% { transform:translateY(-3vh) } 100% { transform:translateY(103vh) } }
+.ny-badge { display:inline-block; background:rgba(120,160,255,.12); border:1px solid #3a4a6a; color:#dbe6ff; padding:6px 16px; border-radius:18px; font-size:1.05em; margin-bottom:12px; }
+.ny-garland { display:flex; justify-content:space-between; gap:6px; padding:8px 6px; }
+.ny-garland span { width:7px; height:7px; border-radius:50%; opacity:.85; }
 .facts { display:flex; gap:14px; flex-wrap:wrap; margin:26px 0; }
 .fact { background:var(--panel); border-left:3px solid var(--accent);
         padding:14px 18px; max-width:300px; }

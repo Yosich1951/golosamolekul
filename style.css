@@ -21,12 +21,9 @@ nav a:hover { color:var(--ink); }
 .ny-hat { position:absolute; top:-24px; left:-14px; transform:rotate(-14deg); z-index:2; filter:drop-shadow(0 2px 3px rgba(0,0,0,.5)); }
 .ny-garland { display:flex; justify-content:space-between; gap:6px; padding:8px 6px; }
 .ny-garland span { width:7px; height:7px; border-radius:50%; opacity:.85; }
-.ny-hat2 { position:absolute; top:0; right:9%; z-index:6;
-           transform-origin:50% 0; pointer-events:none;
-           animation:nyswing 2.6s ease-in-out infinite alternate;
-           filter:drop-shadow(0 3px 5px rgba(0,0,0,.55)); }
-@keyframes nyswing { from { transform:rotate(7deg) }
-                     to { transform:rotate(-7deg) } }
+.ny-hat3 { position:absolute; top:-26px; right:-34px; width:72px; transform-origin:36px 20px; pointer-events:none; z-index:2; animation:nyhat3 3.2s ease-in-out infinite alternate; filter:drop-shadow(0 3px 5px rgba(0,0,0,.5)); }
+@keyframes nyhat3 { from { transform:rotate(5deg) }
+                    to { transform:rotate(-5deg) } }
 .facts { display:flex; gap:14px; flex-wrap:wrap; margin:26px 0; }
 .fact { background:var(--panel); border-left:3px solid var(--accent);
         padding:14px 18px; max-width:300px; }

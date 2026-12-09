@@ -13,7 +13,7 @@ nav a { color:var(--muted); text-decoration:none; margin-left:22px; }
 nav a:hover { color:var(--ink); }
 .hero { padding:56px 0 30px; position:relative; }
 .ny-compo { position:absolute; top:-14px; left:56%; width:240px; height:300px; pointer-events:none; z-index:4; }
-.ny-swing { transform-origin:152px 28px; animation:nyswing 3.4s ease-in-out infinite alternate; }
+.ny-swing { transform-origin:150px 60px; animation:nyswing 3.4s ease-in-out infinite alternate; }
 @keyframes nyswing { from { transform:rotate(5.5deg) }
                     to { transform:rotate(-5.5deg) } }
 .hero h1 { font-weight:normal; font-size:2.3em; margin:.2em 0; }

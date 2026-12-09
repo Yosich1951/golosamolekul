@@ -17,7 +17,8 @@ nav a:hover { color:var(--ink); }
 .ny-snow { position:fixed; top:0; left:0; width:100%; height:100%; pointer-events:none; z-index:5; overflow:hidden; }
 .ny-flake { position:absolute; top:-3vh; border-radius:50%; background:#fff; animation:nyfall linear infinite; }
 @keyframes nyfall { 0% { transform:translateY(-3vh) } 100% { transform:translateY(103vh) } }
-.ny-badge { display:inline-block; background:rgba(120,160,255,.12); border:1px solid #3a4a6a; color:#dbe6ff; padding:6px 16px; border-radius:18px; font-size:1.05em; margin-bottom:12px; }
+.ny-badge { display:inline-block; position:relative; background:rgba(120,160,255,.12); border:1px solid #3a4a6a; color:#dbe6ff; padding:10px 20px 8px 26px; border-radius:18px; font-size:1.05em; margin:18px 0 12px; }
+.ny-hat { position:absolute; top:-24px; left:-14px; transform:rotate(-14deg); z-index:2; filter:drop-shadow(0 2px 3px rgba(0,0,0,.5)); }
 .ny-garland { display:flex; justify-content:space-between; gap:6px; padding:8px 6px; }
 .ny-garland span { width:7px; height:7px; border-radius:50%; opacity:.85; }
 .facts { display:flex; gap:14px; flex-wrap:wrap; margin:26px 0; }
